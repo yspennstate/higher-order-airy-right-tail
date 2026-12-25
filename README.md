@@ -1,5 +1,7 @@
 # The right tail of higher-order stochastic Airy operators and edges of unitary ensembles
 
+Zenodo: [doi:10.5281/zenodo.24444148](https://doi.org/10.5281/zenodo.24444148) (all versions).
+
 Yitzchak Shmalo
 
 Krishnapur, Rider and Virág proposed a random Schrödinger operator S_{β,k} on the half-line as the scaling limit of
