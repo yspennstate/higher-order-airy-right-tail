@@ -15,4 +15,4 @@ of the kernel of Claeys, Its and Krasovsky, so the conjecture fails there.
 
 ## Contents
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
